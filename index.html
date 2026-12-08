@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея артефактов</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+    <h1>Галерея артефактов</h1>
+
+    <button id="theme-btn">Сменить тему</button>
+
+    <div class="add-form">
+        <input id="artifact-title" placeholder="Название">
+        <input id="artifact-category" placeholder="Категория">
+        <input id="artifact-image" placeholder="URL изображения">
+        <button id="add-btn">Добавить артефакт</button>
+    </div>
+
+    <div id="banner" hidden></div>
+
+    <input id="search" placeholder="Поиск по категории">
+
+    <label>
+        <input type="checkbox" id="favorite-filter">
+        Только избранное
+    </label>
+
+    <div id="tabs">
+        <button id="all-tab">Все</button>
+    </div>
+
+    <p id="counter">Артефактов: 0</p>
+
+    <div id="gallery"></div>
+
+    <div id="modal" class="modal" hidden>
+        <div class="modal-content">
+            <button id="close-modal">Закрыть</button>
+            <h2 id="modal-title"></h2>
+            <img id="modal-image" alt="Изображение артефакта">
+            <p id="modal-category"></p>
+        </div>
+    </div>
+
+</body>
+
+</html>
